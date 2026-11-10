@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a third-year PhD student in the Khoury College of Computer Sciences at Northeastern University, advised by Prof. [Cheng Tan](https://naizhengtan.github.io/). I am working on Large Language Model Systems and safety. I am creating systems to evaluate LLMs efficiently and comprehensively.
+I am a third-year PhD student in the Khoury College of Computer Sciences at Northeastern University, advised by Prof. [Cheng Tan](https://naizhengtan.github.io/). I am working on Large Language Model Systems and evaluation. I am creating systems to evaluate LLMs efficiently and comprehensively.
 
 
 
