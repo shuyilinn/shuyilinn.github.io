@@ -43,14 +43,6 @@ I am a third-year PhD student in the Khoury College of Computer Sciences at Nort
   - CS5600 (Spring 2026)
   - CS6640 (Spring 2025)
 
-### Honors & Awards
-
-- Travel Grant, SOSP 2024
-- Travel Grant, MLSys 2024
-- Travel Grant, OSDI 2023
-
-
-
 ### Education
 
 - Ph.D. in Computer Science, Northeastern University, 2029 (expected)
